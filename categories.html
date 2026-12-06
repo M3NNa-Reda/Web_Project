@@ -1,0 +1,170 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categories</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background-color: #fff5f7;
+            font-family: Arial, sans-serif;
+            color: #593b45;
+        }
+
+        h1 {
+            text-align: center;
+            color: #bd6686;
+            margin-top: 45px;
+            font-size: 35px;
+        }
+
+        body > p {
+            text-align: center;
+            color: #99717f;
+            font-size: 17px;
+            margin-bottom: 15px;
+        }
+
+        .categories-container {
+            padding: 45px 25px 60px;
+            display: flex;
+            justify-content: center;
+            align-items: stretch;
+            flex-wrap: wrap;
+            gap: 30px;
+            text-align: center;
+        }
+
+        .category-card {
+            width: 350px;
+            padding: 20px;
+            background-color: #ffffff;
+            border: 1px solid #f3c5d3;
+            border-radius: 18px;
+            box-shadow: 0 5px 18px rgba(190, 105, 137, 0.12);
+            transition: 0.3s;
+        }
+
+        .category-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 25px rgba(190, 105, 137, 0.2);
+        }
+
+        .category-card img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        .category-card h2 {
+            color: #c45f83;
+            font-size: 25px;
+            margin: 10px 0 18px;
+        }
+
+        .category-card p {
+            color: #85616e;
+            font-size: 15px;
+            line-height: 1.7;
+            min-height: 50px;
+        }
+
+        a {
+            background-color: #e99ab4;
+            text-decoration: none;
+            border: none;
+            color: white;
+            padding: 11px 22px;
+            border-radius: 25px;
+            display: inline-block;
+            font-weight: bold;
+            margin-top: 10px;
+            transition: 0.3s;
+        }
+
+        a:hover {
+            background-color: #c45f83;
+            color: white;
+        }
+
+        @media (max-width: 600px) {
+            .category-card {
+                width: 100%;
+            }
+
+            h1 {
+                font-size: 28px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Explore Our Categories</h1>
+
+    <p>Discover our beauty and personal care collections.</p>
+
+    <div class="categories-container">
+
+        <section class="category-card">
+            <h2>Skin Care</h2>
+
+            <img src="https://i.pinimg.com/236x/ab/e3/6b/abe36b3f7daa77011aae0ff3dafe8197.jpg"
+                 alt="Skin Care Products">
+
+            <p>
+                Take care of your skin with our skincare essentials
+                for a healthy and glowing look.
+            </p>
+
+            <a href="products.html#skin-care" target="content-frame">
+                Explore Skin Care
+            </a>
+        </section>
+
+        <section class="category-card">
+            <h2>Hair Care</h2>
+
+            <img src="https://www.amaradayspa.com/cdn/shop/collections/Untitled_design.png?v=1710435218"
+                 alt="Hair Care Products">
+
+            <p>
+                Keep your hair healthy, soft and shiny
+                with our hair care collection.
+            </p>
+
+            <a href="products.html#hair-care" target="content-frame">
+                Explore Hair Care
+            </a>
+        </section>
+
+        <section class="category-card">
+            <h2>Body Care</h2>
+
+            <img src="https://images.verifiedmarketresearch.com/assets/Top-7-personal-care-product-companies-empowering-beauty-and-enhancing-well-being.jpg"
+                 alt="Body Care Products">
+
+            <p>
+                Give your body the care it deserves
+                with our collection of body care essentials.
+            </p>
+
+            <a href="products.html#body-care" target="content-frame">
+                Explore Body Care
+            </a>
+        </section>
+
+    </div>
+
+</body>
+</html>

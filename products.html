@@ -1,0 +1,322 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glowify | Products</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 20px;
+            background-color: #fff5f7;
+            font-family: Arial, sans-serif;
+            color: #593b45;
+        }
+
+        h1 {
+            text-align: center;
+            color: #c45f83;
+            font-size: 35px;
+            margin-top: 25px;
+        }
+
+        .description {
+            text-align: center;
+            color: #99717f;
+            font-size: 16px;
+            margin-bottom: 30px;
+        }
+
+
+        .filter-buttons {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin: 30px 0;
+        }
+
+        .filter-buttons button {
+            background-color: #f3c5d3;
+            color: #593b45;
+            border: 1px solid #e99ab4;
+            padding: 12px 25px;
+            border-radius: 25px;
+            font-size: 15px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .filter-buttons button:hover,
+        .filter-buttons button.active {
+            background-color: #c45f83;
+            color: white;
+        }
+
+
+        .products-container {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 25px;
+            max-width: 1150px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+
+        .product-card {
+            background-color: white;
+            border: 1px solid #f3c5d3;
+            border-radius: 15px;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(190, 105, 137, 0.12);
+            transition: 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 8px 20px rgba(190, 105, 137, 0.2);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .product-card h2 {
+            color: #c45f83;
+            font-size: 21px;
+        }
+
+        .product-card p {
+            color: #85616e;
+            line-height: 1.6;
+            font-size: 14px;
+        }
+
+        .price {
+            color: #b84d75 !important;
+            font-size: 19px !important;
+            font-weight: bold;
+        }
+
+        .category-name {
+            color: #bd8297 !important;
+            font-size: 13px !important;
+        }
+
+        .product-card button {
+            background-color: #e99ab4;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        .product-card button:hover {
+            background-color: #c45f83;
+        }
+
+        .no-products {
+            display: none;
+            text-align: center;
+            color: #c45f83;
+            padding: 30px;
+        }
+
+        @media (max-width: 800px) {
+            .products-container {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 500px) {
+            .products-container {
+                grid-template-columns: 1fr;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Our Products</h1>
+
+    <p class="description">
+        Discover our beauty and personal care collection.
+    </p>
+
+
+    <div class="filter-buttons">
+
+        <button class="active" data-filter="All">
+            All Products
+        </button>
+
+        <button data-filter="Skin Care">
+            Skin Care
+        </button>
+
+        <button data-filter="Hair Care">
+            Hair Care
+        </button>
+
+        <button data-filter="Body Care">
+            Body Care
+        </button>
+
+    </div>
+
+
+    <div class="products-container">
+
+
+        <div class="product-card" data-category="Skin Care">
+
+            <img src="https://cdn.sanity.io/images/t70t1kyk/intermediate/41196c901a4b15d7c3f3ffe07fa664fc7afe7aa2-954x954.jpg?q=80&auto=format" alt="Face Wash">
+
+            <h2>Face Wash</h2>
+
+            <p class="category-name">Skin Care</p>
+
+            <p>
+                A gentle cleanser that removes dirt and excess oil
+                while keeping your skin fresh.
+            </p>
+
+            <p class="price">$12.00</p>
+
+            <button type="button">View Details</button>
+
+        </div>
+
+
+        <div class="product-card" data-category="Skin Care">
+
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/039/954/844/small/ai-generated-face-cream-moisturiser-skincare-and-bodycare-product-on-pink-background-spa-and-organic-beauty-cosmetics-for-natural-skin-care-routine-photo.jpg" alt="Moisturizer">
+
+            <h2>Moisturizer</h2>
+
+            <p class="category-name">Skin Care</p>
+
+            <p>
+                Keeps your skin soft, smooth and hydrated
+                throughout the day.
+            </p>
+
+            <p class="price">$18.00</p>
+
+            <button type="button">View Details</button>
+
+        </div>
+
+
+
+        <!-- Hair Care -->
+
+        <div class="product-card" data-category="Hair Care">
+
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0aMGAYreyHni9kEeqr0rYQo8ohs3zQbxG0fyQdqoHbw&s" alt="Shampoo">
+
+            <h2>Shampoo</h2>
+
+            <p class="category-name">Hair Care</p>
+
+            <p>
+                Gently cleanses hair and removes dirt
+                and product buildup.
+            </p>
+
+            <p class="price">$14.00</p>
+
+            <button type="button">View Details</button>
+
+        </div>
+
+
+        <div class="product-card" data-category="Hair Care">
+
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvLLJ_d2nxFo21ayXUd9zy630kjau7h56EuWmtmCNEkQ&s=10" alt="Conditioner">
+
+            <h2>Conditioner</h2>
+
+            <p class="category-name">Hair Care</p>
+
+            <p>
+                Helps detangle hair and leaves it soft
+                and easy to manage.
+            </p>
+
+            <p class="price">$16.00</p>
+
+            <button type="button">View Details</button>
+
+        </div>
+
+
+        
+
+        <!-- Body Care -->
+
+        <div class="product-card" data-category="Body Care">
+
+            <img src="https://www.kimirica.shop/cdn/shop/files/ATW-Pink_Caribbean-300ml-Body_Lotion_Listing_Images-01.jpg?v=1764933171&width=2048" alt="Body Lotion">
+
+            <h2>Body Lotion</h2>
+
+            <p class="category-name">Body Care</p>
+
+            <p>
+                Helps nourish dry skin and keeps your body
+                feeling soft and smooth.
+            </p>
+
+            <p class="price">$15.00</p>
+
+            <button type="button">View Details</button>
+
+        </div>
+
+
+        <div class="product-card" data-category="Body Care">
+
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIGi0ofu9S1KHvpnj05vAiiR1Vr1cWdJOKoMbCxJguhw&s" alt="Body Scrub">
+
+            <h2>Body Scrub</h2>
+
+            <p class="category-name">Body Care</p>
+
+            <p>
+                Helps remove dead skin cells and leaves
+                your skin feeling refreshed.
+            </p>
+
+            <p class="price">$17.00</p>
+
+            <button type="button">View Details</button>
+
+        </div>
+
+    </div>
+
+    <p class="no-products">
+        No products found.
+    </p>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
