@@ -65,7 +65,38 @@
         nav > a:hover {
             background-color: #c45f83;
         }
+        .nav-right {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
 
+        .nav-right a {
+            text-decoration: none;
+            font-weight: bold;
+            padding: 10px 20px;
+            border-radius: 20px;
+            transition: 0.3s;
+        }
+
+        .login-link {
+            color: #c45f83;
+            border: 2px solid #e99ab4;
+            background-color: white;
+        }
+
+        .login-link:hover {
+            background-color: #fff5f7;
+        }
+
+        .register-link, .cart-link {
+            background-color: #e99ab4;
+            color: white;
+        }
+
+        .register-link:hover, .cart-link:hover {
+            background-color: #c45f83;
+        }
         iframe {
             width: 100%;
             height: 700px;
@@ -96,9 +127,14 @@
             <li><a href="categories.html" target="content-frame">Categories</a></li>
             <li><a href="products.html" target="content-frame">Products</a></li>
             <li><a href="contact.html" target="content-frame">Contact</a></li>
+
         </ul>
 
-        <a href="cart.html" target="content-frame">Cart 🛒</a>
+        <div class="nav-right">
+            <a class="login-link" href="login.html" target="content-frame">Login</a>
+            <a class="register-link" href="register.html" target="content-frame">Register</a>
+            <a class="cart-link" href="cart.html" target="content-frame">Cart 🛒</a>
+        </div>
     </nav>
 
     <main>
