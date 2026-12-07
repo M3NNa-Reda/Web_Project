@@ -102,28 +102,17 @@ document.addEventListener("DOMContentLoaded", () => {
 
         btn.addEventListener("click", () => {
             const name = card.querySelector("h2")?.innerText.trim() || "Product";
-            const category = card.querySelector(".category-name")?.innerText.trim() || "";
+            const category = card.querySelector(".category-name")?.innerText.trim() || card.dataset.category || "";
             const priceText = card.querySelector(".price")?.innerText.trim() || "$0";
             const price = parseFloat(priceText.replace(/[^0-9.]/g, "")) || 0;
             const image = card.querySelector("img")?.getAttribute("src") || "";
-
-            const paragraphs = Array.from(card.querySelectorAll("p"));
-            const descPara = paragraphs.find(
-                (p) => !p.classList.contains("price") && !p.classList.contains("category-name")
-            );
-            const usage = descPara ? descPara.innerText.trim() : "";
 
             const selectedProduct = {
                 id: index + 1,
                 name,
                 category,
                 price,
-                qty: 1,
-                image,
-                usage,
-                suitableFor: category === "Hair Care" ? "All hair types" : "All skin types",
-                size: "Standard",
-                directions: usage || "Use as part of your daily care routine."
+                image
             };
 
             localStorage.setItem("selectedProduct", JSON.stringify(selectedProduct));
