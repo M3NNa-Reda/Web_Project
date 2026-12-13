@@ -53,6 +53,10 @@
     border-radius: 30px;
     transition: 0.3s;
 }
+.hero-text a:hover {
+    background-color: #794d53;
+    transition: 0.3s;
+}
 
 .hero-text a:hover {
     background-color: #a85d68;
