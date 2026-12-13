@@ -108,6 +108,10 @@
     padding: 12px 25px;
     border-radius: 20px;
 }
+.hero-text a:hover {
+    background-color: #794d53;
+    transition: 0.3s;
+}
 
 .hero-img {
     width: 45%;
