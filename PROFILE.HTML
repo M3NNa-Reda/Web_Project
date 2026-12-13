@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile - Glowify</title>
+    <link rel="stylesheet" href="profile.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>My Profile</h1>
+        <p class="subtitle">Manage Your Account</p>
+
+        <div class="profile-content">
+
+            <div class="profile-box">
+                <div class="avatar">G</div>
+                <h2>Personal Information</h2>
+
+                <form id="profileForm">
+
+                    <label>Full Name</label>
+                    <input type="text" id="name" required>
+
+                    <label>Email</label>
+                    <input type="email" id="email" required>
+
+                    <label>Phone</label>
+                    <input type="tel" id="phone">
+
+                    <label>Address</label>
+                    <textarea id="address"></textarea>
+
+                    <button type="submit">Save Changes</button>
+
+                    <p id="message"></p>
+                </form>
+            </div>
+
+            <div class="orders-box">
+                <h2>My Orders</h2>
+                <div id="ordersList"></div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="profile.js"></script>
+</body>
+</html>

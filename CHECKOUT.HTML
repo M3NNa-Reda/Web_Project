@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - Glowify</title>
+    <link rel="stylesheet" href="checkout.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Checkout</h1>
+        <p class="subtitle">Complete Your Order</p>
+
+        <div class="checkout-content">
+
+            <div class="form-box">
+                <h2>Shipping Information</h2>
+
+                <form id="checkoutForm">
+                    <label>Full Name</label>
+                    <input type="text" id="name" required>
+
+                    <label>Email</label>
+                    <input type="email" id="email" required>
+
+                    <label>Phone Number</label>
+                    <input type="tel" id="phone" required>
+
+                    <label>Address</label>
+                    <textarea id="address" required></textarea>
+
+                    <label>Payment Method</label>
+                    <select id="payment" required>
+                        <option value="">Select Payment</option>
+                        <option>Cash on Delivery</option>
+                        <option>Card on Delivery</option>
+                    </select>
+
+                    <button type="submit">Place Order</button>
+                    <p id="message"></p>
+                </form>
+            </div>
+
+            <div class="summary-box">
+                <h2>Order Summary</h2>
+                <div id="orderItems"></div>
+
+                <p>Subtotal: <span id="subtotal">$0.00</span></p>
+                <p>Shipping: <span id="shipping">$0.00</span></p>
+                <h3>Total: <span id="total">$0.00</span></h3>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="checkout.js"></script>
+</body>
+</html>
