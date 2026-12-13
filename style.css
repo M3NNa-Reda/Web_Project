@@ -66,12 +66,7 @@
             background-color: #fff5f7;
         }
 
-        footer {
-            text-align: center;
-            padding: 15px;
-            background-color: white;
-            color: #3b3035;
-        }
+        
 
     
 /* Hero Section */
@@ -193,12 +188,3 @@
 }
 
 
-/* Footer */
-
-footer {
-    background-color: #794d53;
-    color: white;
-    text-align: center;
-    padding: 25px;
-    line-height: 2;
-} 
